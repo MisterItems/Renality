@@ -1,0 +1,376 @@
+# This file will automatically update with entries for new content after a build and reload.
+
+Items: {
+	Bogus: {
+		DisplayName: Bogus
+		Tooltip:
+			'''
+			Template of an item
+			Replacing this tooltip is duty 
+			It's snowing on Mt.Fuji
+			i liead, it aint
+			'''
+	}
+
+	BogWoodItem: {
+		Tooltip: Its green
+		DisplayName: Bog Wood
+	}
+
+	BogWoodWallItem: {
+		Tooltip: Its also green
+		DisplayName: Bog Wood Wall
+	}
+
+	BogWoodPlatformItem: {
+		Tooltip: ""
+		DisplayName: Bog Wood Platform
+	}
+
+	BogWoodChairItem: {
+		DisplayName: Bog Wood Chair
+		Tooltip: ""
+	}
+
+	BogWoodWorkbenchItem: {
+		Tooltip: ""
+		DisplayName: Bog Wood Workbench
+	}
+
+	BogWoodDoorItem: {
+		Tooltip: ""
+		DisplayName: Bog Wood Door
+	}
+
+	Placeables: {
+		BogSeeds: {
+			DisplayName: Bog Seeds
+			Tooltip: ""
+		}
+
+		BogWoodChestItem: {
+			DisplayName: Bog Wood Chest
+			Tooltip: ""
+		}
+	}
+
+	BogWallItem: {
+		DisplayName: Bog Wall
+		Tooltip: ""
+	}
+
+	BogBrickItem: {
+		DisplayName: Bog Brick
+		Tooltip: ""
+	}
+
+	BogBrickWallItem: {
+		DisplayName: Bog Brick Wall
+		Tooltip: ""
+	}
+
+	GloomiteBar: {
+		DisplayName: Gloomite Bar
+		Tooltip: ""
+	}
+
+	GloomiteOreItem: {
+		DisplayName: Gloomite Ore
+		Tooltip: ""
+	}
+
+	BoggedSixShooter: {
+		DisplayName: Bogged Six Shooter
+		Tooltip: Unloads all six chambers per shot
+	}
+
+	SwampRod: {
+		DisplayName: Swamp Rod
+		Tooltip: Shoots a slow, homing swamp orb
+	}
+
+	ZieglersSkewer: {
+		DisplayName: Ziegler's Skewer
+		Tooltip: Shoots a piercing skewer beam
+	}
+
+	OozeGatlingGun: {
+		DisplayName: Ooze Gatling Gun
+		Tooltip:
+			'''
+			Magically shoots an infinite number
+			of Bog Slimes
+			'''
+	}
+
+	GelrendSplitter: {
+		DisplayName: Gelrend Splitter
+		Tooltip:
+			'''
+			Stabs a blade through the sky which fires a 
+			slash after stopping
+			The slash does half damage
+			'''
+	}
+
+	Soghip: {
+		DisplayName: Soghip
+		Tooltip:
+			'''
+			5 summon tag damage
+			Very soggy
+			'''
+	}
+
+	RottenScrew: {
+		DisplayName: Rotten Screw
+		Tooltip:
+			'''
+			Uses mana to tear apart the screw into
+			many homing metal pieces
+			'''
+	}
+
+	BogusStaff: {
+		DisplayName: Bogus Staff
+		Tooltip:
+			'''
+			Summons bouncy boggy slimes that spews
+			metal shards
+			'''
+	}
+
+	GloomiteBroadsword: {
+		DisplayName: Gloomite Broadsword
+		Tooltip: ""
+	}
+
+	GloomiteAxe: {
+		DisplayName: Gloomite Axe
+		Tooltip: ""
+	}
+
+	GloomitePickaxe: {
+		DisplayName: Gloomite Pickaxe
+		Tooltip: ""
+	}
+
+	GloomiteHammer: {
+		DisplayName: Gloomite Hammer
+		Tooltip: ""
+	}
+
+	GloomiteBow: {
+		DisplayName: Gloomite Bow
+		Tooltip: ""
+	}
+
+	GloomiteShortsword: {
+		DisplayName: Gloomite Shortsword
+		Tooltip: ""
+	}
+
+	GloomiteBreastplate: {
+		DisplayName: Gloomite Breastplate
+		Tooltip: ""
+	}
+
+	GloomiteHelmet: {
+		SetBonus: 7 defense
+		DisplayName: Gloomite Helmet
+		Tooltip: ""
+	}
+
+	GloomiteGreaves: {
+		DisplayName: Gloomite Greaves
+		Tooltip: ""
+	}
+
+	BogGodTrophyItem: {
+		DisplayName: Bog God Trophy
+		Tooltip: ""
+	}
+
+	BogGodRelicItem: {
+		Tooltip: ""
+		DisplayName: Bog God Relic
+	}
+
+	OozeBarrier: {
+		DisplayName: Ooze Barrier
+		Tooltip: Grants knockback immunity
+	}
+
+	BogGodTreasureBag: {
+		DisplayName: Bog God Treasure Bag
+		Tooltip: ""
+	}
+
+	PitifulCrown: {
+		DisplayName: Pitiful Crown
+		Tooltip:
+			'''
+			Summons the Bog God when used in the Bogs
+			Not Consumable
+			"I fear no god, but this thing? Is no god."
+			'''
+	}
+
+	DenseOoze: {
+		Tooltip: It has a dense core, while the outside is fluid
+		DisplayName: Dense Ooze
+	}
+
+	MechOozeBlaster: {
+		Tooltip: Rapidly shoots ooze chunks at the enemy
+		DisplayName: Mech Ooze Blaster
+	}
+
+	BogSlimeBanner: {
+		DisplayName: Bog Slime Banner
+		Tooltip: ""
+	}
+
+	GreatCoagulator: {
+		DisplayName: Great Coagulator
+		Tooltip:
+			'''
+			True melee hits unleash semi-homing shards
+			Grants +15 defense when held
+			'''
+	}
+
+	ReboundTosser: {
+		DisplayName: Rebound Tosser
+		Tooltip: Throws bouncy blobs of slime
+	}
+
+	BiofilmNucleotide: {
+		DisplayName: Biofilm Testing Kit
+		Tooltip:
+			'''
+			Increases your maximum number of minions by 1
+			Increases summoning damage by +7%
+			"Don't shoot! I'm with the science team!"
+			'''
+	}
+
+	MuckrayTuningFork: {
+		DisplayName: Muckray Tuning Fork
+		Tooltip: Fires a penetrating sludge beam
+	}
+
+	BerserkEmblem: {
+		DisplayName: Berserk Emblem
+		Tooltip:
+			'''
+			Grants +40% true melee damage
+			But reduces all other melee damage by -25%
+			'''
+	}
+
+	DecimatorEmblem: {
+		DisplayName: Decimator Emblem
+		Tooltip:
+			'''
+			Grants +55% true melee damage
+			Also grants +8% critical strike chance
+			But reduces all other melee damage by -50%
+			Does not stack with downgrades
+			'''
+	}
+
+	BogBouncerBanner: {
+		DisplayName: Bog Bouncer Banner
+		Tooltip: ""
+	}
+
+	ClumslimeStaff: {
+		DisplayName: Clumslime Staff
+		Tooltip: ""
+	}
+}
+
+Tiles: {
+	BogWoodTile.MapEntry: Bog Wood Tile
+	BogWoodPlatform.MapEntry: Bog Wood Platform
+	BogWoodChair.MapEntry: Bog Wood Chair
+	BogWoodWorkbench.MapEntry: Bog Wood Workbench
+	BogWoodDoorOpen.MapEntry: Bog Wood Door Open
+	BogWoodDoorClosed.MapEntry: Bog Wood Door Closed
+	BogGrassTile.MapEntry: Bog Grass
+	BogWoodChest.MapEntry: Bog Wood Chest
+	GloomiteBars.MapEntry: Gloomite Bars
+	GloomiteOre.MapEntry: Gloomite Ore
+}
+
+Walls: {
+	BogWoodWall.MapEntry: Bog Wood Wall
+	BogWall.MapEntry: Bog Wall
+	BogWallSafe.MapEntry: Bog Wall Safe
+}
+
+Biomes: {
+	BogBiome: {
+		TownNPCDialogueName: the Bog
+		DisplayName: Bog
+	}
+}
+
+WorldGen: {
+	BogBiomePassMessage: The Bog is Bogging
+	BogTallGrassPassMessage: Bog grass is growing
+	BogCleanupPassMessage: Bog Cleanup
+	BogVinesPassMessage: Bog Vines are growing
+	BogLootChestsPassMessage: Bog Chests
+	BogOresPassMessage: Bog Shinies
+}
+
+Projectiles: {
+	SwampRodProjectile.DisplayName: Swamp Rod Projectile
+	ZieglersSkewerProjectile.DisplayName: Zieglers Skewer Projectile
+	ZieglersSkewerSwordProjectile.DisplayName: Zieglers Skewer Sword Projectile
+	ZieglersSkewerBeamProjectile.DisplayName: Zieglers Skewer Beam Projectile
+	OozeGatlingGunProjectile.DisplayName: Ooze Gatling Gun Projectile
+	GelrendSplitterProjectile.DisplayName: Gelrend Splitter Projectile
+	GelrendSplitterShockwaveProjectile.DisplayName: Gelrend Splitter Shockwave Projectile
+	SoghipProjectile.DisplayName: Soghip Projectile
+	RottenScrewProjectile.DisplayName: Rotten Screw Projectile
+	BogSlimeMinion.DisplayName: Bog Slime Minion
+	BogSlimeScrewProjectile.DisplayName: Bog Slime Screw Projectile
+	GloomiteShortswordProjectile.DisplayName: Gloomite Shortsword Projectile
+	BogGodBlob.DisplayName: Bog God Blob
+	BogGodPlop.DisplayName: Bog God Plop
+	BogGodGlob.DisplayName: Bog God Glob
+	BogGodShard.DisplayName: Bog God Shard
+	BogGodPlip.DisplayName: Bog God Plip
+	MechOozeBlasterProjectile.DisplayName: Mech Ooze Blaster Projectile
+	GreatCoagulatorShard.DisplayName: Great Coagulator Shard
+	ReboundTosserBlob.DisplayName: Rebound Tosser Blob
+	MuckrayTuningForkBeam.DisplayName: Muckray Tuning Fork Beam
+	ClumslimeMinion.DisplayName: Clumslime Minion
+}
+
+Buffs: {
+	SoghipDebuff: {
+		DisplayName: Soghip Debuff
+		Description: h
+	}
+
+	BogSlimeBuff: {
+		DisplayName: Bog Slime Buff
+		Description: A rusty slime is following you
+	}
+
+	ClumslimeBuff: {
+		DisplayName: Clumslime Buff
+		Description: Mods.Renality.Buffs.ClumslimeBuff.Description
+	}
+}
+
+NPCs: {
+	BogSlime.DisplayName: Bog Slime
+	BogGod.DisplayName: Bog God
+	BogSlimeOrber.DisplayName: Bog Slime Orber
+	BogBouncer.DisplayName: Bog Bouncer
+}

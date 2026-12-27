@@ -1,0 +1,12 @@
+C:\Users\renal\Documents\My Games\Terraria\tModLoader\ModSources\Renality\bin\Debug\net8.0\Renality.deps.json
+C:\Users\renal\Documents\My Games\Terraria\tModLoader\ModSources\Renality\bin\Debug\net8.0\Renality.dll
+C:\Users\renal\Documents\My Games\Terraria\tModLoader\ModSources\Renality\bin\Debug\net8.0\Renality.pdb
+C:\Users\renal\Documents\My Games\Terraria\tModLoader\ModSources\Renality\obj\Debug\net8.0\Renality.csproj.AssemblyReference.cache
+C:\Users\renal\Documents\My Games\Terraria\tModLoader\ModSources\Renality\obj\Debug\net8.0\Renality.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\renal\Documents\My Games\Terraria\tModLoader\ModSources\Renality\obj\Debug\net8.0\Renality.AssemblyInfoInputs.cache
+C:\Users\renal\Documents\My Games\Terraria\tModLoader\ModSources\Renality\obj\Debug\net8.0\Renality.AssemblyInfo.cs
+C:\Users\renal\Documents\My Games\Terraria\tModLoader\ModSources\Renality\obj\Debug\net8.0\Renality.csproj.CoreCompileInputs.cache
+C:\Users\renal\Documents\My Games\Terraria\tModLoader\ModSources\Renality\obj\Debug\net8.0\Renality.dll
+C:\Users\renal\Documents\My Games\Terraria\tModLoader\ModSources\Renality\obj\Debug\net8.0\refint\Renality.dll
+C:\Users\renal\Documents\My Games\Terraria\tModLoader\ModSources\Renality\obj\Debug\net8.0\Renality.pdb
+C:\Users\renal\Documents\My Games\Terraria\tModLoader\ModSources\Renality\obj\Debug\net8.0\ref\Renality.dll
